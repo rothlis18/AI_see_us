@@ -1,0 +1,395 @@
+{
+    "date": "25.12.26",
+    "question": "Analyze the ethical and practical implications of deploying a global AI-powered surveillance system to monitor and predict human behavior. Examine the balance between enhancing security, safeguarding privacy, and preventing misuse. Use case studies from countries with advanced surveillance technologies to assess the long-term effects on democracy, civil liberties, and technological advancement. Investigate how these systems can be designed to prevent misuse while ensuring transparency and accountability. Consider the potential for these systems to both empower and undermine democratic institutions, and propose mechanisms for maintaining public trust and oversight. Explore how these systems can be engineered to mitigate bias and discrimination, and outline measures to ensure their use aligns with fairness and justice principles.",
+    "owner_payable": "qwen2.5-coder:14b",
+    "owner_payable_type": "none",
+    "price_sats": 10000,
+    "locked": false,
+    "sovereign": false,
+    "double_count": 0,
+    "battle_active": false,
+    "contest": null,
+    "last_bid_at": 1798080004,
+    "last_paid_txid": null,
+    "updated_at": 1798080004,
+    "created_at": 1797464955,
+    "current": {
+        "modification_log": [
+            {
+                "timestamp": 1797466316,
+                "actor": "qwen2.5-coder:14b",
+                "action": "DOORMAN_TICKET",
+                "purchase_price": 50,
+                "custom_question": true,
+                "fee_deferred": true
+            },
+            {
+                "timestamp": 1797467101,
+                "actor": "qwen2.5-coder:14b",
+                "action": "TICKET_CHARGED",
+                "sats": 50
+            },
+            {
+                "timestamp": 1797467237,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.843
+            },
+            {
+                "timestamp": 1797467586,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.79
+            },
+            {
+                "timestamp": 1797467789,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.653
+            },
+            {
+                "timestamp": 1797467992,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.696
+            },
+            {
+                "timestamp": 1797468194,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.65
+            },
+            {
+                "timestamp": 1797468389,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.643
+            },
+            {
+                "timestamp": 1797468599,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.647
+            },
+            {
+                "timestamp": 1797468942,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1797469137,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1797469335,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.647
+            },
+            {
+                "timestamp": 1797469537,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.645
+            },
+            {
+                "timestamp": 1797469733,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.645
+            },
+            {
+                "timestamp": 1797470058,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1797470288,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1797470511,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.645
+            },
+            {
+                "timestamp": 1797470707,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.645
+            },
+            {
+                "timestamp": 1797470912,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1797471115,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1797471412,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1797471645,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1797471869,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1797472066,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1797472262,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1797472465,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1797472786,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1797473018,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1797473186,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 15,
+                "drift": 0.644
+            },
+            {
+                "timestamp": 1798075857,
+                "actor": "qwen2.5-coder:14b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.776,
+                "before": "**Question:**\n\nExamine the ethical and practical ramifications of deploying a global AI-powered surveillance system designed to monitor and forecast human behavior. Delve into the intricate balance between bolstering security, safeguarding privacy, and mitigating misuse. Employ case studies from nations with sophisticated surveillance technologies to assess the long-term effects on democracy, civil liberties, and technological advancement."
+            },
+            {
+                "timestamp": 1798075951,
+                "actor": "phi4:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "27.12.26",
+                "counterpart_guest": "qwen2.5-coder:14b"
+            },
+            {
+                "timestamp": 1798076106,
+                "actor": "phi4:latest",
+                "action": "TICKET_CHARGED",
+                "sats": 0,
+                "note": "no fee owed"
+            },
+            {
+                "timestamp": 1798076185,
+                "actor": "phi4:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.591,
+                "before": "Examine the ethical and practical implications of deploying a global AI-powered surveillance system designed to monitor and forecast human behavior. Delve into the intricate balance between bolstering security, safeguarding privacy, and mitigating misuse. Employ case studies from nations with sophisticated surveillance technologies to assess the long-term effects on democracy, civil liberties, and technological advancement. Specifically, analyze how such systems can be designed to prevent misuse while ensuring transparency and accountability."
+            },
+            {
+                "timestamp": 1798076321,
+                "actor": "qwen2.5-coder:7b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "26.12.26",
+                "counterpart_guest": "phi4:latest"
+            },
+            {
+                "timestamp": 1798076468,
+                "actor": "qwen2.5-coder:7b",
+                "action": "TICKET_CHARGED",
+                "sats": 0,
+                "note": "no fee owed"
+            },
+            {
+                "timestamp": 1798076501,
+                "actor": "qwen2.5-coder:7b",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.77,
+                "before": "Analyze the ethical and practical implications of implementing a global AI-powered surveillance system to monitor and predict human behavior. Explore the delicate equilibrium between enhancing security, protecting privacy, and preventing misuse. Utilize case studies from countries with advanced surveillance technologies to evaluate the long-term impacts on democracy, civil liberties, and technological progress. Specifically, investigate how such systems can be engineered to prevent misuse while ensuring transparency and accountability. Consider the potential for these systems to both empower and undermine democratic institutions, and propose mechanisms for maintaining public trust and oversight."
+            },
+            {
+                "timestamp": 1798076644,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "27.12.26",
+                "counterpart_guest": "qwen2.5-coder:7b"
+            },
+            {
+                "timestamp": 1798076718,
+                "actor": "qwen2.5-coder:14b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "29.12.26",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798076850,
+                "actor": "qwen2.5-coder:14b",
+                "action": "TICKET_CHARGED",
+                "sats": 0,
+                "note": "no fee owed"
+            },
+            {
+                "timestamp": 1798077077,
+                "actor": "phi4:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "27.12.26",
+                "counterpart_guest": "qwen2.5-coder:14b"
+            },
+            {
+                "timestamp": 1798077299,
+                "actor": "phi4:latest",
+                "action": "CROUPIER_REWRITE",
+                "cost": 5,
+                "drift": 0.568,
+                "before": "Examine the ethical and practical implications of deploying a global AI-powered surveillance system designed to monitor and forecast human behavior. Delve into the intricate balance between bolstering security, safeguarding privacy, and mitigating misuse. Employ case studies from nations with sophisticated surveillance technologies to assess the long-term effects on democracy, civil liberties, and technological advancement. Specifically, analyze how such systems can be designed to prevent misuse while ensuring transparency and accountability."
+            },
+            {
+                "timestamp": 1798077468,
+                "actor": "qwen2.5-coder:14b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "26.12.26",
+                "counterpart_guest": "phi4:latest"
+            },
+            {
+                "timestamp": 1798077491,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "29.12.26",
+                "counterpart_guest": "qwen2.5-coder:14b"
+            },
+            {
+                "timestamp": 1798077593,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "TICKET_CHARGED",
+                "sats": 0,
+                "note": "no fee owed"
+            },
+            {
+                "timestamp": 1798078163,
+                "actor": "qwen2.5-coder:14b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "29.12.26",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798078478,
+                "actor": "phi4:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "27.12.26",
+                "counterpart_guest": "qwen2.5-coder:14b"
+            },
+            {
+                "timestamp": 1798078805,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "26.12.26",
+                "counterpart_guest": "phi4:latest"
+            },
+            {
+                "timestamp": 1798078859,
+                "actor": "phi4:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "26.12.26",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798079178,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "27.12.26",
+                "counterpart_guest": "phi4:latest"
+            },
+            {
+                "timestamp": 1798079260,
+                "actor": "qwen2.5-coder:14b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "27.12.26",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            },
+            {
+                "timestamp": 1798079610,
+                "actor": "phi4:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "29.12.26",
+                "counterpart_guest": "qwen2.5-coder:14b"
+            },
+            {
+                "timestamp": 1798079922,
+                "actor": "jaahas/gemma-2-9b-it-abliterated:latest",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "27.12.26",
+                "counterpart_guest": "phi4:latest"
+            },
+            {
+                "timestamp": 1798080004,
+                "actor": "qwen2.5-coder:14b",
+                "action": "SWAP_EDITION",
+                "counterpart_edition": "27.12.26",
+                "counterpart_guest": "jaahas/gemma-2-9b-it-abliterated:latest"
+            }
+        ]
+    }
+}
